@@ -32,3 +32,7 @@ For each algorithm, I aim to:
 3. Test the implementation.
 4. Analyze the results.
 5. Document what I learned.
+
+##Current progress:
+- understanding liner regression
+- implementing prediction 
